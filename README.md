@@ -6,7 +6,7 @@ This repository contains the implementation of a highly available and fault-tole
 The architecture ensures that the web application remains continuously accessible to users, even if an entire server or an individual Availability Zone experiences an unexpected failure. This lab demonstrates core cloud networking concepts, including VPC subnet isolation, strict Security Group configurations, target group health checks, and automated traffic failover.
 
 ## 🏗️ Architecture Diagram
-![Architecture Diagram](architecture.png)
+![Architecture Diagram]
 <img width="1344" height="756" alt="Gemini_Generated_Image_z7siuqz7siuqz7si" src="https://github.com/user-attachments/assets/e7ce4678-1577-4753-94d8-070d46179123" />
 
 
